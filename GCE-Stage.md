@@ -25,11 +25,11 @@ You can download the Photon OS for GCE from here.
 #Installing Photon OS on Google Compute Engine
 After you’ve downloaded the Photon OS image for GCE, begin by creating a new bucket to store your Photon OS image for GCE.
 
-GCE1
+![gce1](https://cloud.githubusercontent.com/assets/11306358/9568167/a6a8a91a-4f07-11e5-9a65-8d3867578a3b.jpg)
 
 Once you’ve created the bucket, you’re ready to upload the Photon OS image. While viewing the bucket that you’ve created, click the “Upload files” button, navigate to your Photon OS image and click the “Choose” button. The lower-right corner of the screen should show an upload progress window. As shown below, you should see your Photon OS compressed image in the file list for the bucket that you’d created when the upload is complete.
 
-GCE2
+![gce2](https://cloud.githubusercontent.com/assets/11306358/9568168/a6c86732-4f07-11e5-8072-1c542d4f12e0.jpg)
 
 Next, we need to create a new image. Click on “Images” in the “Compute” category in the left panel; then, click on the “New Image” button. Enter a name for the Image in the Name field and change the “Source Type” to “Cloud Storage Object” using the pull-down menu. Then, in the “Cloud Storage object path” field, enter the bucket name and filename as the path to the Photon OS image for GCE. In this example, where the bucket was named “photon_storage,” we entered:
  
@@ -37,13 +37,13 @@ Next, we need to create a new image. Click on “Images” in the “Compute” 
 
 *Note: The new image form will autopopulate the gs:// file path prefix.*
 
-GCE3
+![gce3](https://cloud.githubusercontent.com/assets/11306358/9568171/a6f6467a-4f07-11e5-8fff-016cf8ab5615.jpg)
 
 After you’re finished completing the name and Cloud Storage object path, click the “Create” button to create your image. You should be returned to your Images catalog and your Photon OS image should be at the top of the list. To create an instance, check the box next to the Photon OS image and click the “Create Instance” button. On the “Create a new instance” form, provide a name for this instance, confirm the Zone into which this instance is to be deployed and, before clicking “Create,” place a check in the boxes for “Allow HTTP traffic” and “Allow HTTPS traffic.” 
 
 Outside of this demo, your application may or may not require these firewall rules. Please choose accordingly outside of this demo. However, since we will demonstrate a running web server container, we want these ports to be open for our instance. 
 
-GCE4
+![gce4](https://cloud.githubusercontent.com/assets/11306358/9568170/a6f30492-4f07-11e5-99b5-a9c2fe72ec1d.jpg)
 
 When the instance is created you will be returned to your list of VM instances. If you click on the instance, the status page for the instance will allow you to SSH into your Photon OS environment using the SSH button at the top of the panel. 
 
@@ -68,14 +68,14 @@ Now the Docker daemon service is running, it is a simple task to “pull” and 
 
 This will then pull the Nginx Web Server files and appropriate dependent containers to ensure this containerized application can run.  You will see a screenshot similar to below, as the container and dependencies are downloaded and the container is prepared to run:
 
-GCE5
+![gce5](https://cloud.githubusercontent.com/assets/11306358/9568172/a6fe2372-4f07-11e5-82dd-12d6ebd8a7c6.jpg)
 
 Once “docker run” process is completed, you will be returned to the command prompt.  You now have a fully active website up and running through typing just a single command within Photon OS using containers.
 To test that your Web Server is active, we need to get the IP address of the Photon OS Virtual Machine. To get the IP address, enter the following command ifconfig. This command will display a list of network adapters connected to the virtual machine.  Typically, the web server daemon will be bound on “eth0;” record the IP address associated with eth0. Alternatively, visit the status page of your Photon OS instance in GCE where the IP address is listed under “External IP."
  
 Start a browser on your host machine and enter the IP address of your Photon OS Virtual Machine.  The following screen should appear and that will show that your web server is active:
 
-GCE6
+![gce6](https://cloud.githubusercontent.com/assets/11306358/9568169/a6d4b140-4f07-11e5-934d-acda0bf505e8.jpg)
 
 You can now run any other containerized application from Docker Hub or your own containerized application within Photon OS.
 
