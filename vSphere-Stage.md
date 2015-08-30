@@ -36,7 +36,7 @@ Technically, there are additional ways that you could create a Photon OS instanc
 ## Creating a Photon OS VM by Importing the OVA
 Using the OVA is a fast and easy way to create a Photon OS VM. Once you’ve downloaded the OVA, log in to your vSphere environment and, from the “Actions” pull-down menu, select, “Deploy OVF Template …” On the popup window, point vSphere to the OVA file that you’ve downloaded. 
 
-VSPHERE1
+![vsphere1](https://cloud.githubusercontent.com/assets/11306358/9568101/1fc05610-4f06-11e5-912c-0009be3ef065.jpg)
 
 Click the “Next” button at the bottom of the window and vSphere will upload and validate your OVA. Depending on bandwidth, this operation might take a while. 
 After validating the image, vSphere will present a summary of the details of the OVA. Click the “Next” button to proceed to selecting a location to store the imported Photon OS instance.
@@ -51,34 +51,34 @@ At this point, you’ve got a Photon OS instance ready to go; but, before you po
 Once the ISO image has been uploaded to a datastore that is attached to the host on which you’ll create the Photon OS virtual machine, start the installation process by creating a new virtual machine.
 When creating a new VM, the first thing you’ll need to specify is the compatibility of that VM with ESXi versions. Select a compatibility level for your VM, as shown below. Photon OS shouldn’t require any particular compatibility, but VMware recommends that you choose the latest available option for your release of vSphere.
 
-VSPHERE2
+![vsphere2](https://cloud.githubusercontent.com/assets/11306358/9568103/200be058-4f06-11e5-876c-8d3645abb638.jpg)
 
 When prompted for Guest OS Family, choose “Linux” and, for Guest OS Version, choose “Other 3.x Linux (64-bit)”. 
 
-VSPHERE3
+![vsphere3](https://cloud.githubusercontent.com/assets/11306358/9568111/21ae2920-4f06-11e5-97e6-3be30cea894b.jpg)
 
 The recommended virtual hardware settings for your Photon VM are heavily dependent upon container load you intend to run within Photon OS – more containers and/or more intensive containers will require you to adjust these settings for your application load. At a minimum, we recommend 2 vCPU, 1024MB memory, 20GB hard disk.  Any unwanted devices should be removed.  Be sure to mount the Photon OS ISO on the CD/DVD Drive and put a check in the box next to, “Connect At Power On.”
 
-VSPHERE4
+![vsphere4](https://cloud.githubusercontent.com/assets/11306358/9568107/2089147e-4f06-11e5-9549-908b8ab21a86.jpg)
 
 To summarize, these are the settings we recommend as a starting point for your Photon OS container runtime host:
 Thin provisioned, hardware compatibility: ESXi 6.0 and later (VM version 11)
 
 Power on the Photon OS virtual machine and, within a few seconds, the Photon Installer Boot Menu will appear.  Download and install the Remote Console if you do not have it already, otherwise click Launch Remote Console to interact with the installer.
 
-VSPHERE5
+![vsphere5](https://cloud.githubusercontent.com/assets/11306358/9568105/20589cd6-4f06-11e5-8b6c-88974382317d.jpg)
 
 Once connected to the remote console, select “Install” to proceed.
 
-VSPHERE6
+![vsphere6](https://cloud.githubusercontent.com/assets/11306358/9568102/20033584-4f06-11e5-8e58-cc75d9bb5e89.jpg)
 
 After you accept the EULA, the Installer will detect one disk, which should be the 20GB volume configured as part of the virtual machine creation. Select the disk and press enter.  You will be prompted to confirm it is okay to erase the entire disk, select “Yes” to accept and proceed with the installation.
 
-VSPHERE7
+![vsphere7](https://cloud.githubusercontent.com/assets/11306358/9568104/2043ea16-4f06-11e5-9b8f-48f6037501da.jpg)
 
 You will now be presented with five installation options:
 
-VSPHERE8
+![vsphere8](https://cloud.githubusercontent.com/assets/11306358/9568106/207e4fc6-4f06-11e5-9e4a-3d113c7b5049.jpg)
 
 Each install option provides a different runtime environment, depending on your requirements:
 * Photon Micro: Photon Micro is a completely stripped down version of Photon that can serve as an application container, but doesn’t have sufficient packages for hosting containers. This version is only suited for running an application as a container. Due to the extremely limited set of packages installed, this might be considered the most secure version. 
@@ -95,7 +95,7 @@ For the purposes of this how-to guide, select option 2, “Photon Minimal.”  O
 
 You will now be prompted for a hostname. Photon OS will prepopulate a randomly generated, unique hostname; you can either use this suggestion or enter your own hostname, as shown in the screenshot below:
 
-VSPHERE9
+![vsphere9](https://cloud.githubusercontent.com/assets/11306358/9568108/20a8348a-4f06-11e5-9826-fcf992fb6635.jpg)
 
 After selecting a hostname and pressing “Enter,” you will be prompted to first enter and, then, confirm the system root password. If you have trouble with unintentional repeated characters in the Remote Console follow KB 196 (http://kb.vmware.com/kb/196) for a setting to apply to the virtual machine.
 
@@ -105,11 +105,11 @@ After confirming the password, the installation process should begin.
 
 Installation times will vary based on system hardware and installation options, but most installations complete in less than one minute. Once the install is complete you will get a confirmation prompt on the screen stating “Congratulations, Photon has been installed in xx secs, Press any key to continue to boot…”  - Press any key and the virtual machine will reboot into Photon OS.
 
-VSPHERE10
+![vsphere10](https://cloud.githubusercontent.com/assets/11306358/9568109/20c1ea88-4f06-11e5-94f1-e62f5544ddcf.jpg)
 
 As the initial boot process begins, you will see the Photon splash screen before you are taken to a login prompt.
 
-VSPHERE11
+![vsphere11](https://cloud.githubusercontent.com/assets/11306358/9568110/20d90fba-4f06-11e5-9314-26aab8b13750.jpg)
 
 At the login prompt, enter “root” as the username and provide the password chosen during the installation. 
 
@@ -134,14 +134,14 @@ Now the docker daemon service is running, it is a simple task to “pull” and 
 
 This will then pull the Nginx Web Server files and appropriate dependent containers to ensure this containerized application can run.  You will see a screenshot similar to below, as the container and dependencies are downloaded and the container is prepared to run: 
 
-VSPHERE12
+![vsphere12](https://cloud.githubusercontent.com/assets/11306358/9568112/21aeeedc-4f06-11e5-9feb-280e4a8f2d5b.jpg)
 
 Once “docker run” process is completed, you will be returned to the command prompt.  You now have a fully active website up and running through typing just a single command within Photon OS using containers.
 To test that your Web Server is active, we need to get the IP address of the Photon OS Virtual Machine. To get the IP address, enter the following command ifconfig. This will now display a list of adapters connected to the virtual machine.  Typically, the web server daemon will be bound on “eth0.”  
 
 Start a browser on your host machine and enter the IP address of your Photon OS Virtual Machine.  The following screen will appear and that will show that your web server is active:
 
-VSPHERE13
+![vsphere13](https://cloud.githubusercontent.com/assets/11306358/9568113/21b1990c-4f06-11e5-9136-afe1e45bd105.jpg)
 
 You can now run any other containerized application from Docker Hub or your own containerized application within Photon OS.
 
