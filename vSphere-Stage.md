@@ -124,11 +124,11 @@ To run Docker from the command prompt, enter the command below to initialize the
 
 `systemctl start docker`
 
-To ensure docker daemon service runs on every subsequent VM reboot, enter :
+To ensure docker daemon service runs on every subsequent VM reboot, enter:
 
 `systemctl enable docker`
 
-Now the docker daemon service is running, it is a simple task to “pull” and start the Nginx Web Server container from Docker Hub.  To do this, type the following command: -
+Now the docker daemon service is running, it is a simple task to “pull” and start the Nginx Web Server container from Docker Hub.  To do this, enter the following command:
 
 `docker run -d -p 80:80 vmwarecna/nginx`
 
@@ -138,8 +138,8 @@ VSPHERE12
 
 Once “docker run” process is completed, you will be returned to the command prompt.  You now have a fully active website up and running through typing just a single command within Photon OS using containers.
 To test that your Web Server is active, we need to get the IP address of the Photon OS Virtual Machine. To get the IP address, enter the following command ifconfig. This will now display a list of adapters connected to the virtual machine.  Typically, the web server daemon will be bound on “eth0.”  
- 
-Start a browser on your host machine and enter the IP address of your Photon OS Virtual Machine.  The following screen will appear and that will show that your web server is active: -
+
+Start a browser on your host machine and enter the IP address of your Photon OS Virtual Machine.  The following screen will appear and that will show that your web server is active:
 
 VSPHERE13
 
