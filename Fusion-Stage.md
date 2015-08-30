@@ -155,12 +155,19 @@ You have now successfully setup Photon OS and are ready to use your container ru
 # Installing a Containerized Application to Help Demonstrate Capability
 Now that you have your container runtime environment up and running, you may be wondering, “what can I do now?” A command prompt is not the most exciting!  To help to demonstrate the ease in which you can deploy a containerized application, we will showcase how you can quickly get a Web Server up and running.
 For this example, we will use the popular open source Web Server Nginx. The Nginx application has a customized VMware package and published as a dockerfile and can be downloaded, directly, through the Docker module from the Docker Hub.
+
 To run Docker from the command prompt, enter the command below to initialize the docker engine:
+
 `systemctl start docker`
+
 To ensure Docker daemon service runs on every subsequent VM reboot, enter:
+
 `systemctl enable docker`
+
 Now the Docker daemon service is running, it is a simple task to “pull” and start the Nginx Web Server container from Docker Hub.  To do this, type the following command:
+
 `docker run -d -p 80:80 vmwarecna/nginx`
+
 This will then pull the Nginx Web Server files and appropriate dependent containers to ensure this containerized application can run.  You will see a screenshot similar to below, as the container and dependencies are downloaded and the container is prepared to run:
 
 ![fusion19](https://cloud.githubusercontent.com/assets/11306358/9568066/b3950dd8-4f04-11e5-9333-ac0551a22ace.jpg)
