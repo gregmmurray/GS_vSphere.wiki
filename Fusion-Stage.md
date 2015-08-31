@@ -14,7 +14,7 @@ In order to install and start using Photon OS with VMware Fusion the following p
 * Recommended 2GB of free RAM
 * Recommended at least 300MB of free disk space
 * Photon OS ISO or OVA
-This guide is based on the version 7.1.2 of VMware Fusion Professional as per the Screenshot below.  Our recommendation is to always use the latest version; although, anything from v7.0 onwards should work as advertised. Keep in mind, that Photon OS is being released, initially, as a tech preview – as such, should you encounter any issues, please let us know on Twitter @VMwarePhoton or on our github project page.
+This guide is based on the version 7.1.2 of VMware Fusion Professional as per the Screenshot below.  Our recommendation is to always use the latest version; although, anything from v7.0 onwards should work as advertised. Keep in mind, that Photon OS is being released, initially, as a tech preview – as such, should you encounter any issues, please let us know on Twitter @VMwarePhoton or on our [GitHub project page](https://github.com/vmware/photon).
 
 ![](https://cloud.githubusercontent.com/assets/11306358/9568018/0429361c-4f04-11e5-9e50-8f6ec29bcdf0.jpg)
 
@@ -29,12 +29,11 @@ We’ve made some changes to the way we package Photon OS. In the initial releas
 
 Choose the download that’s right for you and click one of the links below:
 
-You can download the latest Photon OS ISO from here or get the Photon OS OVA from here. 
-* Photon OS, Tech Preview 2 – Full ISO
-* Photon OS, Tech Preview 2 – Minimal ISO
-* Photon OS, Tech Preview 2 - OVA
+* Photon OS, Tech Preview 2 – [Full ISO](https://dl.bintray.com/vmware/photon/iso/1.0TP2/x86_64/%photon-1.0TP2.iso)
+* Photon OS, Tech Preview 2 – [Minimal ISO](https://dl.bintray.com/vmware/photon/iso/1.0TP2/x86_64/%photon-minimal-1.0TP2.iso)
+* Photon OS, Tech Preview 2 - [OVA](https://dl.bintray.com/vmware/photon/ova/1.0TP2/x86_64/photon-1.0TP2.ova)
 
-Technically, there are additional ways that you could create a Photon OS instance on Workstation or Fusion – either making the ISO from source that’s been cloned from the GitHub Photon OS repository, using the instructions found on the GitHub repo, using the scripted installation feature added in Tech Preview 2, or boot Photon OS over a network, using PXE. These options are beyond the scope of this document. If you’re interested in these methods, follow the links provided above. 
+Technically, there are additional ways that you could create a Photon OS instance on Workstation or Fusion – either making the ISO from source that’s been cloned from the GitHub [Photon OS repository](https://github.com/vmware/photon), using the [instructions](https://github.com/vmware/photon/blob/master/docs/build-photon.md) found on the GitHub repo, using the [scripted installation](https://github.com/vmware/photon/blob/master/docs/kickstart.md) feature added in Tech Preview 2, or [boot Photon OS over a network](https://github.com/vmware/photon/blob/master/docs/PXE-boot.md), using PXE. These options are beyond the scope of this document. If you’re interested in these methods, follow the links provided above. 
 
 ## Installing Photon OS on VMware Fusion or VMware Workstation
 This document will cover both installation by importing the Photon OS OVA and installation from the Photon OS ISO. 
