@@ -15,7 +15,7 @@ In order to install and start using Photon OS with VMware vSphere the following 
 * ESXi host with recommended 2GB of free disk space
 * Photon ISO
 
-This guide is based on the VMware vSphere 6.  Our recommendation is to always use the latest version; although, vSphere 5.5 onwards should work as advertised. Keep in mind, that Photon is being released, initially, as a tech preview – as such, should you encounter any issues, please let us know on Twitter @VMwarePhoton or on our github project page.
+This guide is based on the VMware vSphere 6.  Our recommendation is to always use the latest version; although, vSphere 5.5 onwards should work as advertised. Keep in mind, that Photon is being released, initially, as a tech preview – as such, should you encounter any issues, please let us know on Twitter @VMwarePhoton or on our [github project page](https://github.com/vmware/photon).
 
 # Downloading Photon OS
 This document covers installing the Photon OS from an ISO when using VMware vSphere and creating a Photon OS environment by importing the Photon OS OVA.
@@ -24,12 +24,11 @@ We’ve made some changes to the way we package Photon OS. In the initial releas
 
 Choose the download that’s right for you and click one of the links below.
 
-You can download the latest Photon OS ISO from here or get the Photon OS OVA from here. 
-* Photon OS, Tech Preview 2 – Full ISO
-* Photon OS, Tech Preview 2 – Minimal ISO
-* Photon OS, Tech Preview 2 - OVA
+* Photon OS, Tech Preview 2 – [Full ISO](https://dl.bintray.com/vmware/photon/iso/1.0TP2/x86_64/photon-1.0TP2.iso)
+* Photon OS, Tech Preview 2 – [Minimal ISO](https://dl.bintray.com/vmware/photon/iso/1.0TP2/x86_64/photon-minimal-1.0TP2.iso)
+* Photon OS, Tech Preview 2 - [OVA](https://dl.bintray.com/vmware/photon/ova/1.0TP2/x86_64/photon-1.0TP2.ova)
 
-Technically, there are additional ways that you could create a Photon OS instance on vSphere – either making the ISO from source that’s been cloned from the GitHub Photon OS repository, using the instructions found on the GitHub repo, using the scripted installation feature added in Tech Preview 2, or boot Photon OS over a network, using PXE. These options are beyond the scope of this document. If you’re interested in these methods, follow the links provided above. 
+Technically, there are additional ways that you could create a Photon OS instance on vSphere – either making the ISO from source that’s been cloned from the [GitHub Photon OS repository](https://github.com/vmware/photon), using the [instructions](https://github.com/vmware/photon/blob/master/docs/build-photon.md) found on the GitHub repo, using the [scripted installation](https://github.com/vmware/photon/blob/master/docs/kickstart.md) feature added in Tech Preview 2, or [boot Photon OS over a network](https://github.com/vmware/photon/blob/master/docs/PXE-boot.md), using PXE. These options are beyond the scope of this document. If you’re interested in these methods, follow the links provided above. 
 
 # Installing Photon OS on vSphere
 
@@ -40,8 +39,6 @@ Using the OVA is a fast and easy way to create a Photon OS VM. Once you’ve dow
 
 Click the “Next” button at the bottom of the window and vSphere will upload and validate your OVA. Depending on bandwidth, this operation might take a while. 
 After validating the image, vSphere will present a summary of the details of the OVA. Click the “Next” button to proceed to selecting a location to store the imported Photon OS instance.
-
-<SCREENS HERE>
 
 Click “Finish”
 
